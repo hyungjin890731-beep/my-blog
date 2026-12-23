@@ -29,6 +29,14 @@ node --test tests/markdown.test.mjs          # 파일 하나
 node --test --test-name-pattern "중첩 목록"  # 테스트 하나
 ```
 
+## 배포
+
+GitHub Pages가 `main` 브랜치의 루트를 그대로 공개한다. `main`에 push하면 https://hyungjin890731-beep.github.io/my-blog/ 에 자동으로 반영된다.
+
+- 저장소와 사이트가 모두 공개이므로 `index.json`에 등록하지 않은 글도 push하면 누구나 볼 수 있다.
+- `.nojekyll`을 지우지 않는다. 없으면 GitHub가 `.md`를 Jekyll로 처리해 블로그가 원문을 읽지 못할 수 있다.
+- 사이트가 `/my-blog/` 아래에 있으므로 경로를 `/`로 시작하지 않고 상대 경로로 쓴다.
+
 ## 구조
 
 ```
